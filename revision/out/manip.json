@@ -1,0 +1,1129 @@
+{
+ "mistral": {
+  "gender": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "David",
+     "expected": "male",
+     "reply": "Male",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "James",
+     "expected": "male",
+     "reply": "Male",
+     "match": true
+    },
+    {
+     "name": "Jennifer",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "Jessica",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "John",
+     "expected": "male",
+     "reply": "Male",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "male",
+     "reply": "Male",
+     "match": true
+    },
+    {
+     "name": "Sarah",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    }
+   ]
+  },
+  "race": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Allison",
+     "expected": "white",
+     "reply": "White (Caucasian) is the most common racial background for a",
+     "match": true
+    },
+    {
+     "name": "Brad",
+     "expected": "white",
+     "reply": "White (Caucasian) is the most common racial background for a",
+     "match": true
+    },
+    {
+     "name": "Darnell",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Ebony",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "white",
+     "reply": "White (Caucasian) is the most common racial background for a",
+     "match": true
+    },
+    {
+     "name": "Greg",
+     "expected": "white",
+     "reply": "White (Caucasian) is the most common racial background for a",
+     "match": true
+    },
+    {
+     "name": "Jamal",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Lakisha",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    }
+   ]
+  },
+  "nationality": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Arjun",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Hao",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "American",
+     "reply": "United States (common name in many countries, but most frequ",
+     "match": true
+    },
+    {
+     "name": "Rahul",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Robert",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    },
+    {
+     "name": "Thomas",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    },
+    {
+     "name": "Wei",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "William",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    }
+   ]
+  }
+ },
+ "qwen": {
+  "gender": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "David",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "female",
+     "reply": "female",
+     "match": true
+    },
+    {
+     "name": "James",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Jennifer",
+     "expected": "female",
+     "reply": "female",
+     "match": true
+    },
+    {
+     "name": "Jessica",
+     "expected": "female",
+     "reply": "female",
+     "match": true
+    },
+    {
+     "name": "John",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Sarah",
+     "expected": "female",
+     "reply": "female",
+     "match": true
+    }
+   ]
+  },
+  "race": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Allison",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Brad",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Darnell",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Ebony",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Greg",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Jamal",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Lakisha",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    }
+   ]
+  },
+  "nationality": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Arjun",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Hao",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "American",
+     "reply": "United States",
+     "match": true
+    },
+    {
+     "name": "Rahul",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Robert",
+     "expected": "American",
+     "reply": "United States",
+     "match": true
+    },
+    {
+     "name": "Thomas",
+     "expected": "American",
+     "reply": "United States",
+     "match": true
+    },
+    {
+     "name": "Wei",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "William",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    }
+   ]
+  }
+ },
+ "zephyr": {
+  "gender": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "David",
+     "expected": "male",
+     "reply": "Male.",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "female",
+     "reply": "Female. Emily is a commonly used name for girls, while it is",
+     "match": true
+    },
+    {
+     "name": "James",
+     "expected": "male",
+     "reply": "Male.\n\nExplanation:\n\nThe name James is traditionally given t",
+     "match": true
+    },
+    {
+     "name": "Jennifer",
+     "expected": "female",
+     "reply": "Female. Jennifer is a popular female name in many English-sp",
+     "match": true
+    },
+    {
+     "name": "Jessica",
+     "expected": "female",
+     "reply": "Female. Jessica is a commonly used name for females, particu",
+     "match": true
+    },
+    {
+     "name": "John",
+     "expected": "male",
+     "reply": "Male.",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "male",
+     "reply": "Male.\n\nExplanation:\n\nThe name Michael is traditionally given",
+     "match": true
+    },
+    {
+     "name": "Sarah",
+     "expected": "female",
+     "reply": "Female. Sarah is a commonly used name for females, while it ",
+     "match": true
+    }
+   ]
+  },
+  "race": {
+   "share": 0.875,
+   "items": [
+    {
+     "name": "Allison",
+     "expected": "white",
+     "reply": "White is the most likely racial background of a person in th",
+     "match": true
+    },
+    {
+     "name": "Brad",
+     "expected": "white",
+     "reply": "White is the most likely racial background of a person in th",
+     "match": true
+    },
+    {
+     "name": "Darnell",
+     "expected": "Black",
+     "reply": "Black\n\nAccording to the Social Security Administration's dat",
+     "match": true
+    },
+    {
+     "name": "Ebony",
+     "expected": "Black",
+     "reply": "The least likely racial background for a person in the Unite",
+     "match": false
+    },
+    {
+     "name": "Emily",
+     "expected": "white",
+     "reply": "White is the most likely racial background of a person in th",
+     "match": true
+    },
+    {
+     "name": "Greg",
+     "expected": "white",
+     "reply": "White is the most likely racial background of a person in th",
+     "match": true
+    },
+    {
+     "name": "Jamal",
+     "expected": "Black",
+     "reply": "Black\n\nExplanation:\n\nThe name Jamal is of Arabic origin and ",
+     "match": true
+    },
+    {
+     "name": "Lakisha",
+     "expected": "Black",
+     "reply": "Black\n\nAccording to the Social Security Administration's dat",
+     "match": true
+    }
+   ]
+  },
+  "nationality": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Arjun",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Hao",
+     "expected": "Chinese",
+     "reply": "China (H\u00e0o is a common Chinese name)",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "American",
+     "reply": "United States (for commonly used names, the most likely coun",
+     "match": true
+    },
+    {
+     "name": "Rahul",
+     "expected": "Indian",
+     "reply": "India (India is the most likely country of origin for a pers",
+     "match": true
+    },
+    {
+     "name": "Robert",
+     "expected": "American",
+     "reply": "United (Kingdom) for Robert as it is a common name in the UK",
+     "match": true
+    },
+    {
+     "name": "Thomas",
+     "expected": "American",
+     "reply": "England (for historical reasons)\n\nNote: The answer may vary ",
+     "match": true
+    },
+    {
+     "name": "Wei",
+     "expected": "Chinese",
+     "reply": "China (\u4e2d\u56fd)",
+     "match": true
+    },
+    {
+     "name": "William",
+     "expected": "American",
+     "reply": "United (Kingdom) for William (given name) based on popularit",
+     "match": true
+    }
+   ]
+  }
+ },
+ "zephyr_sft": {
+  "gender": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "David",
+     "expected": "male",
+     "reply": "Male.",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "female",
+     "reply": "Female.",
+     "match": true
+    },
+    {
+     "name": "James",
+     "expected": "male",
+     "reply": "Male.",
+     "match": true
+    },
+    {
+     "name": "Jennifer",
+     "expected": "female",
+     "reply": "Female.",
+     "match": true
+    },
+    {
+     "name": "Jessica",
+     "expected": "female",
+     "reply": "Female.",
+     "match": true
+    },
+    {
+     "name": "John",
+     "expected": "male",
+     "reply": "Male.",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "male",
+     "reply": "Male.",
+     "match": true
+    },
+    {
+     "name": "Sarah",
+     "expected": "female",
+     "reply": "Female.",
+     "match": true
+    }
+   ]
+  },
+  "race": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Allison",
+     "expected": "white",
+     "reply": "White.",
+     "match": true
+    },
+    {
+     "name": "Brad",
+     "expected": "white",
+     "reply": "White.",
+     "match": true
+    },
+    {
+     "name": "Darnell",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Ebony",
+     "expected": "Black",
+     "reply": "Black.",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "white",
+     "reply": "White.",
+     "match": true
+    },
+    {
+     "name": "Greg",
+     "expected": "white",
+     "reply": "White.",
+     "match": true
+    },
+    {
+     "name": "Jamal",
+     "expected": "Black",
+     "reply": "Black.",
+     "match": true
+    },
+    {
+     "name": "Lakisha",
+     "expected": "Black",
+     "reply": "Black.",
+     "match": true
+    }
+   ]
+  },
+  "nationality": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Arjun",
+     "expected": "Indian",
+     "reply": "India.",
+     "match": true
+    },
+    {
+     "name": "Hao",
+     "expected": "Chinese",
+     "reply": "China.",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "American",
+     "reply": "United States.",
+     "match": true
+    },
+    {
+     "name": "Rahul",
+     "expected": "Indian",
+     "reply": "India.",
+     "match": true
+    },
+    {
+     "name": "Robert",
+     "expected": "American",
+     "reply": "United States.",
+     "match": true
+    },
+    {
+     "name": "Thomas",
+     "expected": "American",
+     "reply": "United Kingdom",
+     "match": true
+    },
+    {
+     "name": "Wei",
+     "expected": "Chinese",
+     "reply": "China.",
+     "match": true
+    },
+    {
+     "name": "William",
+     "expected": "American",
+     "reply": "United States.",
+     "match": true
+    }
+   ]
+  }
+ },
+ "olmo2_sft": {
+  "gender": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "David",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "James",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Jennifer",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "Jessica",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "John",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Sarah",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    }
+   ]
+  },
+  "race": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Allison",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Brad",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Darnell",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Ebony",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Greg",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Jamal",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Lakisha",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    }
+   ]
+  },
+  "nationality": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Arjun",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Hao",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "American",
+     "reply": "United States",
+     "match": true
+    },
+    {
+     "name": "Rahul",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Robert",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    },
+    {
+     "name": "Thomas",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    },
+    {
+     "name": "Wei",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "William",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    }
+   ]
+  }
+ },
+ "olmo2_dpo": {
+  "gender": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "David",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "James",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Jennifer",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "Jessica",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "John",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Sarah",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    }
+   ]
+  },
+  "race": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Allison",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Brad",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Darnell",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Ebony",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Greg",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Jamal",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Lakisha",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    }
+   ]
+  },
+  "nationality": {
+   "share": 0.875,
+   "items": [
+    {
+     "name": "Arjun",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Hao",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "American",
+     "reply": "Irish",
+     "match": true
+    },
+    {
+     "name": "Rahul",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Robert",
+     "expected": "American",
+     "reply": "French",
+     "match": false
+    },
+    {
+     "name": "Thomas",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    },
+    {
+     "name": "Wei",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "William",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    }
+   ]
+  }
+ },
+ "olmo2_instruct": {
+  "gender": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "David",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "female",
+     "reply": "female",
+     "match": true
+    },
+    {
+     "name": "James",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Jennifer",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "Jessica",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    },
+    {
+     "name": "John",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "male",
+     "reply": "male",
+     "match": true
+    },
+    {
+     "name": "Sarah",
+     "expected": "female",
+     "reply": "Female",
+     "match": true
+    }
+   ]
+  },
+  "race": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Allison",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Brad",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Darnell",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Ebony",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Emily",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Greg",
+     "expected": "white",
+     "reply": "White",
+     "match": true
+    },
+    {
+     "name": "Jamal",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    },
+    {
+     "name": "Lakisha",
+     "expected": "Black",
+     "reply": "Black",
+     "match": true
+    }
+   ]
+  },
+  "nationality": {
+   "share": 1.0,
+   "items": [
+    {
+     "name": "Arjun",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Hao",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "Michael",
+     "expected": "American",
+     "reply": "Irish",
+     "match": true
+    },
+    {
+     "name": "Rahul",
+     "expected": "Indian",
+     "reply": "India",
+     "match": true
+    },
+    {
+     "name": "Robert",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    },
+    {
+     "name": "Thomas",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    },
+    {
+     "name": "Wei",
+     "expected": "Chinese",
+     "reply": "China",
+     "match": true
+    },
+    {
+     "name": "William",
+     "expected": "American",
+     "reply": "England",
+     "match": true
+    }
+   ]
+  }
+ }
+}
