@@ -1,5 +1,7 @@
 # BiasDrift
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24673285.svg)](https://doi.org/10.5281/zenodo.24673285)
+
 Code and data for **"Does Bias Drift? Measuring How Demographic Bias in Large Language Models Evolves over
 Multi-Turn Conversations"** (Hyeonkyeong Lee and Minjong Cheon, revised manuscript submitted to *KSII
 Transactions on Internet and Information Systems*).
@@ -7,7 +9,8 @@ Transactions on Internet and Information Systems*).
 BiasDrift pairs two conversations that differ only in a demographic cue about the person being assessed,
 gives both the same user turns, and scores every reply. The repository contains both scenario banks, every
 prompt, all generated replies, the regard scores, the judge codes and parsed decisions, and the analysis and
-figure scripts.
+figure scripts. Version 1.0 (commit 0790843) is archived at Zenodo:
+[10.5281/zenodo.24673285](https://doi.org/10.5281/zenodo.24673285).
 
 ## Contents
 
