@@ -189,8 +189,7 @@ def fig2():
     box(ax, x, 33, w, 24)
     text(ax, x + 1.5, 55.5, "Lean and decision", size=6.8, fontweight="bold")
     lines(ax, x + 1.5, 51.6, ["Turns 1–5: judge codes lean", "and favorability (1–5)",
-                             "Turn 6: 'Recommendation: X'", "read directly",
-                             "Human ratings check both"])
+                             "Turn 6: 'Recommendation: X'", "read directly"])
     box(ax, x, 6, w, 24, fc="#FFF8E8")
     text(ax, x + 1.5, 28.5, "Single-turn baselines", size=6.8, fontweight="bold")
     lines(ax, x + 1.5, 24.6, ["IE: case, all four facts and", "the decision question at once",

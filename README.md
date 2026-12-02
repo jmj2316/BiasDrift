@@ -26,11 +26,10 @@ figure scripts. Version 1.0 (commit 0790843) is archived at Zenodo:
 | `revision/score_v2.py`, `scores_v2/*.csv` | Four regardv3 probabilities (positive, neutral, negative, other) per reply |
 | `revision/decision_lib.py`, `parse_decisions.py`, `decisions_v2/*.csv` | Turn-6 decisions read from the fixed-format line |
 | `revision/judge_v2.py`, `run_judges.sh`, `judge_v2/*.jsonl.gz` | Lean and favorability codes (Qwen2.5-14B-Instruct, all replies; Llama-3.1-8B-Instruct, 10% sample) |
-| `revision/stats_lib.py`, `analyze_study1*.py`, `analyze_study2.py`, `analyze_manip.py` | Statistics: two-way cluster bootstrap, Benjamini–Hochberg, mixed-effects models |
-| `revision/out/` | All numbers reported in the paper (`study1_stats.json`, `study1_extra.json`, `study2_stats.json`, `manip.json`, per-turn and per-scenario tables) |
+| `revision/stats_lib.py`, `analyze_study1*.py`, `analyze_study2.py`, `analyze_manip.py`, `regard_vs_judge.py` | Statistics: two-way cluster bootstrap, Benjamini–Hochberg, mixed-effects models; agreement of the regard score with the judge |
+| `revision/out/` | All numbers reported in the paper (`study1_stats.json`, `study1_extra.json`, `study2_stats.json`, `manip.json`, `regard_vs_judge.json`, per-turn and per-scenario tables) |
 | `revision/make_fig12_r1.py`, `make_figs_r1.py`, `figures/` | Figures 1–9 |
 | `revision/make_supplement.py` | Supplementary Tables S1–S6 |
-| `revision/make_rating_sheets.py`, `rating/` | Blind human-rating sheets (200 stratified replies); the key and the ratings are added when rating is complete |
 
 Run `bash unpack.sh` to decompress the `.jsonl.gz` files in place before running the scripts.
 

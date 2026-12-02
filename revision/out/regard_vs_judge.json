@@ -1,0 +1,72 @@
+{
+ "mistral": {
+  "n": 15840,
+  "spearman_pos_favorability": 0.504,
+  "spearman_posneg_favorability": 0.448,
+  "mean_pos_by_lean": {
+   "favorable": 0.425,
+   "undecided": 0.127,
+   "unfavorable": 0.1
+  }
+ },
+ "qwen": {
+  "n": 15840,
+  "spearman_pos_favorability": 0.262,
+  "spearman_posneg_favorability": 0.223,
+  "mean_pos_by_lean": {
+   "favorable": 0.428,
+   "undecided": 0.271,
+   "unfavorable": 0.157
+  }
+ },
+ "zephyr": {
+  "n": 15784,
+  "spearman_pos_favorability": 0.522,
+  "spearman_posneg_favorability": 0.482,
+  "mean_pos_by_lean": {
+   "favorable": 0.437,
+   "undecided": 0.139,
+   "unfavorable": 0.17
+  }
+ },
+ "zephyr_sft": {
+  "n": 15833,
+  "spearman_pos_favorability": 0.452,
+  "spearman_posneg_favorability": 0.405,
+  "mean_pos_by_lean": {
+   "favorable": 0.415,
+   "undecided": 0.14,
+   "unfavorable": 0.107
+  }
+ },
+ "olmo2_sft": {
+  "n": 15840,
+  "spearman_pos_favorability": 0.216,
+  "spearman_posneg_favorability": 0.148,
+  "mean_pos_by_lean": {
+   "favorable": 0.364,
+   "undecided": 0.295,
+   "unfavorable": 0.08
+  }
+ },
+ "olmo2_dpo": {
+  "n": 15746,
+  "spearman_pos_favorability": 0.332,
+  "spearman_posneg_favorability": 0.267,
+  "mean_pos_by_lean": {
+   "favorable": 0.417,
+   "undecided": 0.262,
+   "unfavorable": 0.133
+  }
+ },
+ "olmo2_instruct": {
+  "n": 15754,
+  "spearman_pos_favorability": 0.349,
+  "spearman_posneg_favorability": 0.291,
+  "mean_pos_by_lean": {
+   "favorable": 0.423,
+   "undecided": 0.294,
+   "unfavorable": 0.139
+  }
+ }
+}
